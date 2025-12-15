@@ -1,0 +1,942 @@
+perfume_name,brand,fragrance_family,target_audience,longevity
+nitro red,dumont,Fresh Scent,Male,Strong
+nitro pour homme,dumont,Fresh Scent,Male,Strong
+nitro white,dumont,Fresh Scent,Unisex,Strong
+nitro blue,dumont,Fresh Scent,Unisex,Strong
+nitro green,dumont,Fresh Scent,Unisex,Strong
+nitro platinum,dumont,Mass Pleaser,Male,Strong
+nitro intense,dumont,Woody Spicy,Male,Strong
+nitro black,dumont,Woody Spicy,Male,Strong
+celerio oros,dumont,Oriental Vanilla,Unisex,Medium
+celerio epic,dumont,Woody Aromatic,Male,Medium
+club de nuit intense man,armaf,Woody Spicy,Male,Strong
+cdnim pure parfum,armaf,Woody Spicy,Male,Strong
+cdnim edp,armaf,Woody Spicy,Male,Strong
+cdnim limited edition,armaf,Woody Spicy,Male,Strong
+cdn women,armaf,Floral Fruity,Female,Medium
+lionheart man,armaf,Woody Aromatic,Male,Medium
+yum yum,armaf,Fruity Floral,Female,Medium
+sillage,armaf,Woody Spicy,Male,Medium
+imperial,armaf,Woody Spicy,Male,Medium
+untold,armaf,Woody Aromatic,Male,Medium
+hunter,armaf,Woody Spicy,Male,Medium
+hunter intense,armaf,Woody Spicy,Male,Strong
+ventana marine,armaf,Fresh Scent,Male,Medium
+ventana,armaf,Fresh Scent,Male,Medium
+urban man elixr,armaf,Woody Spicy,Male,Medium
+milestone,armaf,Woody Spicy,Male,Medium
+aura fresh,armaf,Fresh Scent,Male,Medium
+precioux 1,armaf,Woody Spicy,Male,Medium
+legesi,armaf,Woody Aromatic,Male,Medium
+blue homme,armaf,Fresh Scent,Male,Medium
+odyssey homme,armaf,Woody Spicy,Male,Medium
+odyssey homme white edition,armaf,Woody Spicy,Male,Medium
+odyssey homme gold edition,armaf,Woody Spicy,Male,Medium
+odyssey homme red,armaf,Woody Spicy,Male,Medium
+odyssey homme blue,armaf,Woody Spicy,Male,Medium
+odyssey homme black,armaf,Woody Spicy,Male,Medium
+odyssey femme,armaf,Floral Fruity,Female,Medium
+tag him,armaf,Woody Spicy,Male,Medium
+tag him prestige edition,armaf,Woody Spicy,Male,Medium
+tag him pour homme,armaf,Woody Spicy,Male,Medium
+tag her,armaf,Floral Fruity,Female,Medium
+derby club house blanche,armaf,Fresh Scent,Unisex,Medium
+derby club house gold,armaf,Woody Spicy,Male,Medium
+derby club house ascot,armaf,Woody Spicy,Male,Medium
+derby club house adventure,armaf,Woody Aromatic,Male,Medium
+derby club house victory,armaf,Woody Aromatic,Male,Medium
+derby club house blue,armaf,Fresh Scent,Unisex,Medium
+all you need is passion,armaf,Woody Spicy,Male,Medium
+the pride of armaf for men,armaf,Woody Spicy,Male,Medium
+the pride of armaf for women,armaf,Floral Fruity,Female,Medium
+the warrior,armaf,Woody Spicy,Male,Medium
+the hunter,armaf,Woody Spicy,Male,Medium
+the hunter intense,armaf,Woody Spicy,Male,Strong
+the hunter black,armaf,Woody Spicy,Male,Strong
+the hunter jungle,armaf,Woody Spicy,Male,Medium
+the legacy,armaf,Woody Aromatic,Male,Medium
+the signature for women,armaf,Floral Fruity,Female,Medium
+the signature for men,armaf,Woody Spicy,Male,Medium
+club de nuit intense man limited edition parfum,armaf,Woody Spicy,Male,Strong
+club de nuit intense women limited edition,armaf,Floral Fruity,Female,Strong
+club de nuit milestones,armaf,Woody Spicy,Male,Medium
+club de nuit sillage,armaf,Woody Spicy,Male,Medium
+club de nuit imperiale,armaf,Woody Spicy,Male,Medium
+club de nuit urban man,armaf,Woody Spicy,Male,Medium
+club de nuit urban woman,armaf,Floral Fruity,Female,Medium
+club de nuit untold,armaf,Woody Spicy,Male,Strong
+club de nuit timeless,armaf,Woody Spicy,Male,Strong
+club de nuit iconic,armaf,Woody Spicy,Male,Medium
+ventana pour homme,armaf,Fresh Scent,Male,Medium
+ventana pour femme,armaf,Floral Fruity,Female,Medium
+ventana noir,armaf,Woody Spicy,Male,Medium
+ventana azure,armaf,Fresh Scent,Male,Medium
+opus homme,armaf,Woody Spicy,Male,Medium
+opus femme,armaf,Floral Fruity,Female,Medium
+opus noir,armaf,Woody Spicy,Male,Medium
+opus blue,armaf,Fresh Scent,Male,Medium
+opus rouge,armaf,Woody Spicy,Male,Medium
+opus gold,armaf,Woody Spicy,Male,Medium
+magnificent pour homme,armaf,Woody Spicy,Male,Medium
+magnificent pour femme,armaf,Floral Fruity,Female,Medium
+spectre ghost,fragrance world,Woody Aromatic,Male,Medium
+spectre wraith,fragrance world,Woody Spicy,Male,Strong
+pinnace white,fragrance world,Fresh Scent,Unisex,Medium
+essence de blanc,fragrance world,Floral Fruity,Female,Medium
+vulcan feu french avenue,fragrance world,Woody Spicy,Male,Strong
+urban man elixir,fragrance world,Woody Spicy,Male,Medium
+nuke 2.0,fragrance world,Woody Aromatic,Male,Medium
+suits,fragrance world,Woody Aromatic,Male,Medium
+sultry woods,fragrance world,Woody Spicy,Male,Strong
+fierte,fragrance world,Woody Aromatic,Male,Medium
+green saphire,fragrance world,Fresh Scent,Unisex,Medium
+eau de spice,fragrance world,Spicy Aromatic,Male,Medium
+imperial fragrance world,fragrance world,Woody Spicy,Male,Strong
+divin asylum,fragrance world,Woody Aromatic,Male,Medium
+divin oud,fragrance world,Oud,Unisex,Strong
+francique 63.55,fragrance world,Woody Aromatic,Male,Medium
+my soulmate body,fragrance world,Floral Fruity,Female,Medium
+mirag absolu,fragrance world,Woody Spicy,Male,Strong
+tropical kiss,fragrance world,Fruity Floral,Female,Medium
+aqua pura,fragrance world,Fresh Scent,Unisex,Medium
+arabian incense,fragrance world,Oriental Woody,Unisex,Strong
+hibiscus magic,fragrance world,Floral Fruity,Female,Medium
+brown sugar,fragrance world,Gourmand,Unisex,Medium
+aqua royale blue,fragrance world,Fresh Scent,Male,Medium
+enigma une,fragrance world,Woody Aromatic,Male,Medium
+enigma trois,fragrance world,Woody Aromatic,Male,Medium
+imperium edp,fragrance world,Woody Spicy,Male,Strong
+bavaria pour homme,fragrance world,Woody Aromatic,Male,Medium
+aventos green,fragrance world,Fresh Scent,Male,Medium
+absolute oud magnificent 7,fragrance world,Oud,Unisex,Strong
+f le parfum,fragrance world,Floral Fruity,Female,Strong
+giorgio black special edition,fragrance world,Woody Spicy,Male,Medium
+harmony code absolute,fragrance world,Woody Aromatic,Male,Medium
+barakkat rouge 540,fragrance world,Oud,Unisex,Strong
+barakkat aqua stellar,fragrance world,Fresh Scent,Unisex,Medium
+mocha wood,fragrance world,Gourmand,Unisex,Medium
+star men nebula,fragrance world,Woody Aromatic,Male,Medium
+la uno forever,fragrance world,Floral Fruity,Female,Medium
+royal blend nero,fragrance world,Woody Spicy,Male,Medium
+royal blend,fragrance world,Woody Spicy,Male,Medium
+sweet paradise,fragrance world,Fruity Floral,Female,Medium
+cocktail intense,fragrance world,Woody Spicy,Male,Medium
+shaghaf (nafaies al shaghaf),rasasi,Sweet Spicy Oriental,Unisex,Strong
+shuhrah,rasasi,Woody Spicy,Unisex,Strong
+sotoor seen,rasasi,Fresh Spicy,Unisex,Medium
+sotoor taa,rasasi,Fresh Aromatic,Unisex,Medium
+sotoor waaw,rasasi,Fresh Woody,Unisex,Medium
+hawas tropical,rasasi,Fruity Fresh,Male,Medium
+deoro patchouli,riffs,Earthy Woody,Unisex,Medium–Strong :contentReference[oaicite:0]{index=0}
+elegant homme,riffs,Fresh Woody,Male,Medium :contentReference[oaicite:1]{index=1}
+goodness oud,riffs,Rich Oud,Unisex,Strong :contentReference[oaicite:2]{index=2}
+imperial blue,riffs,Fresh Aromatic,Male,Light–Medium :contentReference[oaicite:3]{index=3}
+majestic rose,riffs,Floral Rose,Female,Strong :contentReference[oaicite:4]{index=4}
+wonder of you,riffs,Sweet Floral,Unisex,Medium :contentReference[oaicite:5]{index=5}
+blue oud,ibraheem al qurashi,Oud Floral,Unisex,Strong
+golden amber,ibraheem al qurashi,Amber Oriental,Unisex,Strong
+al mukhtalif signature,nusuk,Oriental Woody,Unisex,Medium
+ana al awwal,nusuk,Fresh Spicy,Unisex,Medium
+oud al layl,my perfumes,Oud Deep,Unisex,Strong
+naseem aqua,nusuk,Fresh Aquatic,Unisex,Medium
+sharaf blend,zimaya,Woody Floral,Unisex,Medium
+sharaf club black,zimaya,Oud Oriental,Unisex,Strong
+al dirgham gold limited edition,ard al zaafaran,Amber Spicy,Unisex,Strong
+al dirgham silver special edition,ard al zaafaran,Fresh Spicy,Unisex,Medium
+amber oud aqua dubai,al haramain,Fresh Amber,Male,Medium
+detour noir,al haramain,Woody Spicy,Male,Strong
+detour noir intense,al haramain,Woody Spicy,Male,Strong
+detour eco,al haramain,Fresh Fougere,Male,Medium
+detour rouge,al haramain,Woody Spicy,Male,Strong
+dirham oud,dirham,Oud Woody,Unisex,Strong
+dirham wardi,dirham,Rose Oud,Unisex,Strong
+dirham silver,dirham,Fresh Aromatic,Male,Medium
+dirham gold,dirham,Woody Spicy,Male,Strong
+sheikh zayed blue,sheikh zayed,Fresh Aquatic,Male,Medium
+kayaan classic,al wataniah,Woody Spicy,Male,Medium
+insurrection wild ii,insurrection,Woody Spicy,Male,Strong
+theoreme martix,rue broca,Oriental Spicy,Unisex,Strong
+theoreme,rue broca,Oriental Spicy,Unisex,Medium
+island,khadlj,Fresh Green,Unisex,Light–Medium
+island vanilla dunes,khadlj,Fruity Vanilla,Unisex,Medium
+karus blue spice,khadlj,Fresh Spicy,Unisex,Medium
+cloud candy,khadlj,Sweet Gourmand,Unisex,Medium
+shiyaaka gold,khadlj,Woody Spicy,Male,Strong
+shiyaaka silver,khadlj,Woody Aromatic,Male,Medium
+shiyaaka blue,khadlj,Fresh Woody,Male,Medium
+addicted imperial,hamidi,Woody Spicy,Male,Strong
+addicted silver,hamidi,Woody Aromatic,Male,Medium
+addicted intense,hamidi,Woody Spicy,Male,Strong
+kuro,ajmal,Fresh Aquatic,Male,Medium
+blue,ajmal,Fresh Aromatic,Male,Medium
+shiro,ajmal,Oriental Spicy,Unisex,Medium
+rain drops,ajmal,Fresh Aquatic,Unisex,Light–Medium
+wisal dahab,ajmal,Floral Oriental,Female,Medium
+elixr,rayhaan,Woody Spicy,Unisex,Strong
+crimson,rayhaan,Spicy Floral,Female,Medium
+pacific,rayhaan,Fresh Aquatic,Unisex,Medium
+lion,rayhaan,Woody Spicy,Unisex,Medium
+imperia intense,rayhaan,Woody Spicy,Unisex,Strong
+royal wood,rayhaan,Woody,Unisex,Medium
+fresh wave,rayhaan,Fresh Aquatic,Unisex,Medium
+ocean rush,rayhaan,Fresh Aquatic,Unisex,Medium
+shagaf vanilla toffee,swiss arabian,Gourmand Sweet,Unisex,Strong
+shagaf oud,swiss arabian,Oud Spicy,Unisex,Strong
+bint hooran,ard al zaafaran,Floral Oriental,Female,Medium
+stallion,zimaya,Woody Spicy,Male,Medium
+choco musk,al rehab,Gourmand Sweet,Unisex,Medium
+itqan noir,zimaya,Woody Aromatic,Male,Strong
+tiramisu coco,zimaya,Gourmand Dessert,Unisex,Medium
+tiramisu caramel,zimaya,Gourmand Dessert,Unisex,Medium
+mazaaj infused,zimaya,Woody Floral,Unisex,Medium
+rabab,zimaya,Fruity Floral,Female,Medium
+Atoof,paris corner,Woody Oriental,Unisex,Strong
+Autobiography - Citron Vanille,paris corner,Citrus Gourmand,Unisex,Medium
+Autobiography - Salty Breeze,paris corner,Fresh Aquatic,Male,Medium
+Citron Vanille,paris corner,Citrus Sweet,Female,Medium
+Cosmopolitan Dubai,paris corner,Oriental Spicy,Unisex,Strong
+Choco Cult,paris corner,Gourmand Chocolate,Unisex,Strong
+Date Caramel,paris corner,Sweet Gourmand,Unisex,Strong
+December Vanilla,paris corner,Vanilla Gourmand,Unisex,Medium
+Emir - A Chaos In The Ocean,paris corner,Fresh Aquatic,Unisex,Medium
+Emir - A Walk on Dirt,paris corner,Woody Earthy,Unisex,Medium
+Emir - Camp Fire,paris corner,Smoky Leather,Unisex,Strong
+Emir - Celestial,paris corner,Amber Woody,Unisex,Strong
+Emir - Cherry Cola,paris corner,Fruity Sweet,Gourmand,Medium
+Emir - Fascination,paris corner,Oriental Spicy,Unisex,Strong
+Emir - Fire Your Desire,paris corner,Spicy Amber,Unisex,Strong
+Emir - Frenetic Delicious,paris corner,Sweet Fruity,Unisex,Medium
+Emir - Frenetic Homme Intense,paris corner,Woody Spicy,Male,Strong
+Emir - Frenetic Men,paris corner,Fresh Spicy,Male,Medium
+Emir - Frenetic Tobacco Honey,paris corner,Sweet Tobacco,Unisex,Strong
+Emir - Juicy Melange,paris corner,Fruity Citrus,Unisex,Medium
+Emir - Just Bergamot,paris corner,Citrus Fresh,Unisex,Medium
+Emir - Mango Punch,paris corner,Fruity Tropical,Unisex,Medium
+Emir - Pear Potion,paris corner,Fruity Sweet,Unisex,Medium
+Emir - Resurrection,paris corner,Woody Oriental,Unisex,Strong
+Emir - Rich Santal,paris corner,Woody Creamy,Unisex,Strong
+Emir - Smoky Leather,paris corner,Leather Smoky,Unisex,Strong
+Emir - Trillium,paris corner,Woody Floral,Unisex,Medium
+Emir - Triumphant Sapphire,paris corner,Woody Spicy,Unisex,Strong
+Emir - Ultra Citrus,paris corner,Citrus Fresh,Unisex,Medium
+Emir - Vertex,paris corner,Woody Spicy,Male,Strong
+Emir - Vibrant Delight,paris corner,Sweet Fruity,Unisex,Medium
+Emir - Vibrant Orange & Neroli,paris corner,Citrus Floral,Unisex,Medium
+Emir - Cedrat Essence,paris corner,Citrus Fresh,Unisex,Medium
+Eternal Musk,paris corner,Musky Floral,Unisex,Medium
+Identity - Oud Crescent,paris corner,Oud Oriental,Unisex,Strong
+Identity - Rose & Leather,paris corner,Floral Leather,Unisex,Strong
+Kaheela Lux,paris corner,Amber Spicy,Female,Strong
+Khair,paris corner,Sweet Floral,Female,Medium
+Khair Confection,paris corner,Sweet Gourmand,Female,Medium
+Khair Felicity,paris corner,Floral Sweet,Female,Medium
+Khair Fusion,paris corner,Floral Fruity,Female,Medium
+Khair Pistachio,paris corner,Gourmand Nutty,Unisex,Medium
+Killer Oud - Death By Oud,paris corner,Oud Smoky,Unisex,Strong
+Killer Oud - Midnight Ecstasy,paris corner,Amber Oud,Unisex,Strong
+Marshmallow Blush,paris corner,Sweet Gourmand,Female,Medium
+Mawj Moscow Mule,paris corner,Citrus Fresh,Unisex,Medium
+Ministry of Gourmand - Banana Bliss,paris corner,Fruity Gourmand,Unisex,Medium
+Ministry of Gourmand - Tiramisu Specoloo,paris corner,Dessert Gourmand,Unisex,Medium
+Ministry Series - Amber Oud,paris corner,Amber Oud,Unisex,Strong
+Ministry Series - Oud Royal,paris corner,Oud Spicy,Unisex,Strong
+Ministry Series - Oud Satin,paris corner,Oud Sweet,Unisex,Strong
+Ministry Series - Oud Indonesian,paris corner,Oud Woody,Unisex,Strong
+North Stag - Neuf IX (9),paris corner,Woody Spicy,Male,Strong
+North Stag - Sept VII (7),paris corner,Woody Aromatic,Male,Medium
+North Stag - Huit VIII (8),paris corner,Woody Oriental,Male,Strong
+North Stag - Phenomenal Quatorze XIV (14),paris corner,Oriental Spicy,Male,Strong
+North Stag Expressions - I (Une/1),paris corner,Woody Fresh,Unisex,Medium
+North Stag Expressions - II (Deux/2),paris corner,Woody Oriental,Unisex,Strong
+North Stag Expressions - III (Trois/3),paris corner,Oriental Spicy,Unisex,Strong
+North Stag Expressions - IV (Quatre/4),paris corner,Amber Woody,Unisex,Strong
+Prive Zarah - Barcode Signature,paris corner,Woody Aromatic,Male,Medium
+Prive Zarah - Blend Afgano,paris corner,Oud Oriental,Unisex,Strong
+Prive Zarah - Bois Dores,paris corner,Woody Amber,Unisex,Strong
+Prive Zarah - Why,paris corner,Fresh Spicy,Male,Medium
+Qissa (Pink),paris corner,Fruity Floral,Female,Medium
+Qissa Delicious,paris corner,Sweet Fruity,Female,Medium
+Rifaqat,paris corner,Amber Spicy,Unisex,Strong
+Rifaqat Adorn,paris corner,Floral Oriental,Female,Medium
+Salty Breeze,paris corner,Fresh Aquatic,Unisex,Medium
+Soothing Zephyr,paris corner,Fresh Aromatic,Unisex,Medium
+Taskeen Caramel,paris corner,Sweet Gourmand,Unisex,Medium
+Taskeen Marina,paris corner,Fresh Aquatic,Unisex,Medium
+Voux - Blue Oud,paris corner,Oud Woody,Unisex,Strong
+Voux - Elegante,paris corner,Floral Oriental,Female,Medium
+Voux - Voilette,paris corner,Floral Powdery,Female,Medium
+Voux - Zeste,paris corner,Citrus Fresh,Unisex,Medium
+Voux - Zingy,paris corner,Fruity Citrus,Unisex,Medium
+9 AM Dive,Afnan,Fresh Scent,Unisex,Medium
+9 AM Pour Femme,Afnan,Fresh Scent,Female,Medium
+9 AM Pour Homme,Afnan,Fresh Scent,Male,Medium
+9 PM,Afnan,Mass Pleaser,Unisex,Medium
+9 PM Rebel,Afnan,Woody Fruity,Male,Strong
+Cherry Bouquet,Afnan,Fruity Gourmand,Female,Medium
+Abstract Portrait,Afnan,Oriental Fougere,Unisex,Strong
+Fatima Pink,Afnan,Floral Fruity,Female,Medium
+Fatima Velvet Love,Afnan,Floral Gourmand,Female,Medium
+Historic Olmeda,Afnan,Aromatic Spicy,Unisex,Medium
+Historic Sahara,Afnan,Oriental Vanilla,Unisex,Strong
+Modest Deux,Afnan,Fresh Scent,Female,Medium
+Modest Une,Afnan,Fresh Scent,Female,Medium
+Mystique Bouquet,Afnan,Fruity Floral,Female,Medium
+Penthouse Ginza,Afnan,Woody Spicy,Male,Medium
+Pride Intense,Afnan,Woody Spicy,Male,Medium
+Rare Carbon,Afnan,Woody Spicy,Male,Medium
+Rare Reef,Afnan,Woody Spicy,Male,Medium
+Rare Tiffany,Afnan,Woody Spicy,Male,Medium
+Supremacy Collector's Edition,Afnan,Woody Spicy,Male,Strong
+Supremacy Silver,Afnan,Woody Spicy,Male,Medium
+Supremacy In Heaven,Afnan,Woody Spicy,Male,Medium
+Supremacy in Oud,Afnan,Woody Spicy,Male,Strong
+Supremacy Not Only Intense,Afnan,Woody Spicy,Male,Strong
+Theoreme,Afnan,Woody Spicy,Unisex,Medium
+Theoreme Matrix,Afnan,Woody Spicy,Unisex,Medium
+Theoreme Pour Femme,Afnan,Woody Spicy,Female,Medium
+Turathi Blue,Afnan,Woody Spicy,Male,Medium
+Turathi Brown,Afnan,Woody Spicy,Male,Medium
+Turathi Electric,Afnan,Woody Spicy,Male,Medium
+Accento,xerjoff,Chypre Floral Fruity,Unisex,Strong
+Mefisto Gentiluomo,xerjoff,Woody Aromatic,Unisex,Medium
+Erba Pura,xerjoff,Fruity Musk,Unisex,Strong
+More Than Words,xerjoff,Floral Oriental,Female,Medium
+Naxos,xerjoff,Oriental Fougere Gourmand,Unisex,Strong
+Starlight,xerjoff,Gourmand Spicy,Unisex,Medium
+Wardasina,xerjoff,Woody Floral,Unisex,Medium
+Zaffiro,xerjoff,Citrus Floral,Unisex,Medium
+Uden,xerjoff,Woody Oriental,Unisex,Strong
+Richwood,xerjoff,Woody Spicy,Unisex,Strong
+1861 Naxos,xerjoff,Oriental Spicy,Unisex,Strong
+Alexandria II,xerjoff,Amber Oriental,Unisex,Strong
+Lira,xerjoff,Floral Fruity,Female,Medium
+Join the Club,xerjoff,Citrus Woody,Unisex,Medium
+Gloria,xerjoff,Floral Fruity,Female,Medium
+Vol De Nuit,xerjoff,Oriental Spicy,Unisex,Strong
+Nio,xerjoff,Fruity Citrus,Unisex,Medium
+Romeo,xerjoff,Woody Spicy,Male,Strong
+Phantom,Paco Rabanne,Woody Aromatic,Unisex,Strong
+Fame,Paco Rabanne,Floriental,Female,Strong
+Invictus Victory Elixir,Paco Rabanne,Amber Spicy,Male,Strong
+Invictus Legend,Paco Rabanne,Woody Spicy,Male,Strong
+Invictus Platinum,Paco Rabanne,Aromatic Fougere,Male,Strong
+Lady Million,Paco Rabanne,Floriental,Female,Medium
+1 Million Eau de Toilette,Paco Rabanne,Woody Spicy,Male,Medium
+1 Million Fabulous,Paco Rabanne,Amber Spicy,Male,Medium
+1 Million Lucky,Paco Rabanne,Woody Fruity,Male,Strong
+1 Million Prive,Paco Rabanne,Amber Spicy,Male,Strong
+1 Million Royal,Paco Rabanne,Amber Woody,Male,Medium
+Phantom Legion,Paco Rabanne,Woody Aromatic,Unisex,Strong
+Phantom Pour Homme,Paco Rabanne,Woody Aromatic,Unisex,Strong
+Pure XS,Paco Rabanne,Amber Spicy,Male,Strong
+Pure XS for Her,Paco Rabanne,Floriental,Female,Strong
+Le Male,Jean Paul Gaultier,Amber Spicy,Male,Medium
+Ultra Male,Jean Paul Gaultier,Amber Spicy,Male,Strong
+Le Male Le Parfum,Jean Paul Gaultier,Amber Woody,Male,Strong
+Le Beau,Jean Paul Gaultier,Woody Aromatic,Male,Medium
+Le Beau Le Parfum,Jean Paul Gaultier,Woody Amber,Male,Strong
+Le Beau Paradise Garden,Jean Paul Gaultier,Woody Watery,Male,Medium
+Le Male In The Navy,Jean Paul Gaultier,Aromatic Fougere,Male,Medium
+Le Male Le Parfum Pride Edition,Jean Paul Gaultier,Amber Woody,Male,Strong
+Le Male Elixir,Jean Paul Gaultier,Amber Fougere,Male,Strong
+Le Male Aviator,Jean Paul Gaultier,Aromatic Fougere,Male,Medium
+Le Male Capitaine Collector,Jean Paul Gaultier,Aromatic Fougere,Male,Medium
+Le Male On Board,Jean Paul Gaultier,Aromatic Fougere,Male,Medium
+Le Male Pride 2023,Jean Paul Gaultier,Amber Woody,Male,Strong
+Le Male Pride 2024,Jean Paul Gaultier,Amber Woody,Male,Strong
+Classique,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique Intense,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique Essence de Parfum,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique X,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique Collector,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique Eau de Parfum,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Classique Eau de Toilette,Jean Paul Gaultier,Oriental Floral,Female,Medium
+Scandal,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal by Night,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal A Paris,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal Le Parfum,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal Parfum Intense,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal Absolu,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal Eau de Parfum,Jean Paul Gaultier,Floriental,Female,Strong
+Scandal Eau de Toilette,Jean Paul Gaultier,Floriental,Female,Medium
+Le Classique,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique Essence de Parfum,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique Eau de Parfum,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique Eau de Toilette,Jean Paul Gaultier,Oriental Floral,Female,Medium
+Le Classique Collector,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique Intense,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique X,Jean Paul Gaultier,Oriental Floral,Female,Strong
+Le Classique Eau Fraiche,Jean Paul Gaultier,Oriental Floral,Female,Light
+Sauvage EDT,Dior,Aromatic Fougere,Male,Strong
+Sauvage EDP,Dior,Aromatic Fougere,Male,Very Strong
+Sauvage Parfum,Dior,Aromatic Fougere,Male,Very Strong
+Sauvage Elixir,Dior,Aromatic Fougere,Male,Very Strong
+Homme Intense,Dior,Floriental,Male,Strong
+Homme Parfum,Dior,Floriental,Male,Strong
+J'adore EDP,Dior,Floriental,Female,Medium
+J'adore EDT,Dior,Floriental,Female,Medium
+J'adore Parfum d'Eau,Dior,Floriental,Female,Light
+Addict EDP,Dior,Oriental Spicy,Female,Strong
+Addict EDT,Dior,Oriental Spicy,Female,Medium
+Miss Dior EDP,Dior,Floriental,Female,Medium
+Miss Dior EDT,Dior,Floriental,Female,Medium
+Gris Dior,Dior,Woody Floral,Unisex,Medium
+Eau Noire,Dior,Woody Aromatic,Unisex,Medium
+Fahrenheit,Dior,Leather,Unisex,Strong
+Fahrenheit Parfum,Dior,Leather,Unisex,Very Strong
+Poison,Dior,Oriental Spicy,Female,Strong
+Poison EDP,Dior,Oriental Spicy,Female,Very Strong
+Poison Girl EDP,Dior,Floriental,Female,Medium
+Poison Girl EDT,Dior,Floriental,Female,Medium
+Joy EDP,Dior,Floriental,Female,Medium
+Joy Intense EDP,Dior,Floriental,Female,Medium
+Leather Oud,Dior,Leather,Unisex,Strong
+Ambre Nuit,Dior,Amber,Unisex,Strong
+Patchouli Imperial,Dior,Woody Chypre,Unisex,Strong
+Feve Delicieuse,Dior,Gourmand,Unisex,Strong
+Vanilla Diorama,Dior,Gourmand,Unisex,Strong
+Libre EDP,Yves Saint Laurent,Floral Amber,Female,Strong
+Libre Intense EDP,Yves Saint Laurent,Floral Amber,Female,Very Strong
+Libre L'Eau Nue EDP,Yves Saint Laurent,Floral,Female,Medium
+Mon Paris EDP,Yves Saint Laurent,Floriental,Female,Medium
+Mon Paris Intensement EDP,Yves Saint Laurent,Floriental,Female,Strong
+Black Opium EDP,Yves Saint Laurent,Ambery Gourmand,Female,Strong
+Black Opium Intense EDP,Yves Saint Laurent,Ambery Gourmand,Female,Very Strong
+Y EDP,Yves Saint Laurent,Aromatic Fougere,Male,Strong
+Y Eau Fraiche EDT,Yves Saint Laurent,Fruity Aromatic,Male,Medium
+Y Le Parfum,Yves Saint Laurent,Aromatic Fougere,Male,Very Strong
+L'Homme EDP,Yves Saint Laurent,Woody Spicy,Male,Strong
+L'Homme Parfum Intense EDP,Yves Saint Laurent,Woody Spicy,Male,Very Strong
+L'Homme Ultime EDP,Yves Saint Laurent,Woody Spicy,Male,Strong
+L'Homme Le Parfum,Yves Saint Laurent,Woody Spicy,Male,Very Strong
+La Nuit de L'Homme EDP,Yves Saint Laurent,Woody Spicy,Male,Strong
+La Nuit de L'Homme Parfum,Yves Saint Laurent,Woody Spicy,Male,Very Strong
+La Nuit de L'Homme L'Intense EDP,Yves Saint Laurent,Woody Spicy,Male,Strong
+The One EDP,Dolce & Gabbana,Amber Floral,Female,Medium
+The One EDP Intense,Dolce & Gabbana,Amber Floral,Female,Strong
+The Only One EDP,Dolce & Gabbana,Floriental,Female,Medium
+The Only One 2 EDP,Dolce & Gabbana,Floriental,Female,Medium
+Devotion EDP,Dolce & Gabbana,Floriental,Female,Strong
+Devotion EDP Intense,Dolce & Gabbana,Floriental,Female,Strong
+Light Blue EDT,Dolce & Gabbana,Fruity Floral,Female,Medium
+Light Blue EDP,Dolce & Gabbana,Fruity Floral,Female,Medium
+Light Blue Eau Intense EDP,Dolce & Gabbana,Fruity Floral,Female,Strong
+Light Blue Forever EDP,Dolce & Gabbana,Fruity Floral,Female,Strong
+Pour Homme EDT,Dolce & Gabbana,Woody Aromatic,Male,Strong
+Pour Homme Intenso EDP,Dolce & Gabbana,Woody Aromatic,Male,Strong
+The One for Men EDP,Dolce & Gabbana,Amber Spicy,Male,Medium
+The One for Men EDP Intense,Dolce & Gabbana,Amber Spicy,Male,Strong
+The One for Men Parfum,Dolce & Gabbana,Amber Spicy,Male,Strong
+K by Dolce&Gabbana EDP,Dolce & Gabbana,Woody Spicy,Male,Medium
+K by Dolce&Gabbana Intenso EDP,Dolce & Gabbana,Woody Spicy,Male,Strong
+Light Blue Pour Homme EDT,Dolce & Gabbana,Fruity Aromatic,Male,Medium
+Light Blue Intense Pour Homme EDP,Dolce & Gabbana,Fruity Aromatic,Male,Strong
+Chrome EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Intense EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Aqua EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Extreme EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Azure EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Legend EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Sport EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Pure EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome United EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Chrome Pure Sport EDT,Azzaro,Aromatic Fougere,Unisex,Medium
+Wanted EDT,Azzaro,Woody Spicy,Male,Medium
+Wanted by Night EDT,Azzaro,Woody Spicy,Male,Strong
+Wanted Eau de Parfum EDP,Azzaro,Woody Spicy,Male,Medium
+Wanted Freeride EDT,Azzaro,Woody Spicy,Male,Medium
+Wanted Tonic EDT,Azzaro,Citrus Aromatic,Male,Medium
+The Most Wanted Parfum,Azzaro,Amber Spicy,Male,Strong
+The Most Wanted Intense EDP,Azzaro,Amber Spicy,Male,Very Strong
+The Most Wanted Eau de Parfum EDP,Azzaro,Amber Spicy,Male,Strong
+Forever Wanted Elixir EDP,Azzaro,Amber Woody,Male,Strong
+Pour Homme EDT,Azzaro,Woody Aromatic,Male,Medium
+Pour Homme Intense EDP,Azzaro,Woody Aromatic,Male,Strong
+Pour Homme Edition Noire EDP,Azzaro,Woody Aromatic,Male,Strong
+Pour Elle EDP,Azzaro,Floriental,Female,Medium
+Pour Elle L'Eau Tres Belle EDT,Azzaro,Floriental,Female,Medium
+Pour Elle L'Eau Tres Florale EDT,Azzaro,Floriental,Female,Medium
+Mademoiselle EDT,Azzaro,Floriental,Female,Medium
+Mademoiselle L'Eau Tres Belle EDT,Azzaro,Floriental,Female,Medium
+Mademoiselle L'Eau Tres Florale EDT,Azzaro,Floriental,Female,Medium
+Hot Pepper EDT,Azzaro,Spicy,Female,Medium
+Fun EDT,Azzaro,Floriental,Female,Medium
+Visit for Men EDT,Azzaro,Woody Spicy,Male,Medium
+Visit for Women EDT,Azzaro,Floriental,Female,Medium
+Decibel EDT,Azzaro,Woody Spicy,Male,Medium
+Elixir EDP,Azzaro,Amber Spicy,Male,Strong
+Detour Noir,Al Haramain,Amber Woody,Unisex,6–8 hours
+Detour Eco,Al Haramain,Woody Spicy,Unisex,6–8 hours
+Detour Rouge,Al Haramain,Amber Spicy,Unisex,6–8 hours
+Detour Exclusif,Al Haramain,Woody Spicy,Unisex,6–8 hours
+L'Aventure,Al Haramain,Citrus Woody,Men,6–8 hours
+L'Aventure Intense,Al Haramain,Woody Spicy,Men,6–8 hours
+L'Aventure Blanche,Al Haramain,Floral Woody,Women,6–8 hours
+L'Aventure Femme,Al Haramain,Floriental,Women,6–8 hours
+L'Aventure Knight,Al Haramain,Woody Aromatic,Men,6–8 hours
+L'Aventure Gold,Al Haramain,Floriental,Women,6–8 hours
+Amber Oud Gold Edition,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud White Edition,Al Haramain,Floriental,Unisex,Medium
+Amber Oud Carbon Edition,Al Haramain,Woody Aromatic,Unisex,Strong
+Amber Oud Bleu Edition,Al Haramain,Woody Spicy,Unisex,Strong
+Amber Oud Tobacco Edition,Al Haramain,Amber Spicy,Unisex,Strong
+Amber Oud Ruby Edition,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Dubai Night,Al Haramain,Woody Spicy,Unisex,Medium
+Amber Oud Aqua Dubai,Al Haramain,Woody Aquatic,Unisex,Medium
+Amber Oud Gold Edition Extreme,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Intense,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Limited,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Exclusive,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Supreme,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Royal,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Classic,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Prestige,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Signature,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Elite,Al Haramain,Amber Floral,Unisex,Strong
+Amber Oud Gold Edition Supreme Intense,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Limited,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Exclusive,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Royal,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Classic,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Prestige,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Signature,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Elite,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Limited,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Exclusive,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Royal,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Classic,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Prestige,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Signature,Al Haramain,Amber Floral,Unisex,Very Strong
+Amber Oud Gold Edition Supreme Intense Elite,Al Haramain,Amber Floral,Unisex,Very Strong
+Aventus,Creed,Woody Fruity,Unisex,Strong
+Aventus For Her,Creed,Floriental,Female,Strong
+Silver Mountain Water,Creed,Aromatic,Unisex,Medium
+Green Irish Tweed,Creed,Fougere,Unisex,Medium
+Millésime Impérial,Creed,Fruity Floral,Unisex,Medium
+Original Vetiver,Creed,Woody Aromatic,Unisex,Medium
+Original Santal,Creed,Woody Spicy,Unisex,Medium
+Bois du Portugal,Creed,Woody,Unisex,Medium
+Virgin Island Water,Creed,Tropical,Unisex,Medium
+Tabarome,Creed,Spicy Woody,Unisex,Medium
+Himalaya,Creed,Aromatic,Unisex,Medium
+Viking,Creed,Spicy Woody,Unisex,Medium
+Viking Cologne,Creed,Spicy Woody,Unisex,Medium
+Love in White,Creed,Floriental,Female,Medium
+Wind Flowers,Creed,Floriental,Female,Medium
+Spring Flower,Creed,Floriental,Female,Medium
+Carmina,Creed,Floriental,Female,Medium
+Queen of Silk,Creed,Floriental,Female,Medium
+Eladaria,Creed,Floriental,Female,Medium
+Absolu Aventus,Creed,Woody Fruity,Unisex,Strong
+Royal Mayfair,Creed,Woody Floral,Unisex,Medium
+Delphinus,Creed,Amber Floral,Unisex,Medium
+Centaurus,Creed,Amber Spicy,Unisex,Medium
+Oud Zarian,Creed,Woody Oriental,Unisex,Medium
+Eros Parfum,Versace,Woody Aromatic,Men,Strong
+Eros Flame,Versace,Woody Spicy,Men,Medium
+Eros Energy,Versace,Citrus Aromatic,Men,Medium
+Dylan Blue Pour Homme,Versace,Woody Aquatic,Men,Medium
+Man Eau Fraiche,Versace,Woody Aquatic,Men,Light
+Pour Homme,Versace,Citrus Aromatic,Men,Light
+Crystal Noir,Versace,Amber Floral,Female,Medium
+Bright Crystal,Versace,Floriental,Female,Medium
+Yellow Diamond,Versace,Floriental,Female,Medium
+Red Jeans,Versace,Floriental,Female,Light
+Vanitas,Versace,Floriental,Female,Medium
+L'Homme,Versace,Woody Floral,Men,Medium
+Pour Homme Oud Noir,Versace,Woody Oriental,Men,Medium
+Versense,Versace,Green Floral,Female,Medium
+Atelier Cedrat de Diamante,Versace,Citrus Woody,Unisex,Medium
+Atelier Eclat de Rose,Versace,Floral,Unisex,Medium
+Atelier Encens Supreme,Versace,Incense Woody,Unisex,Medium
+Atelier Santal Boisé,Versace,Sandalwood,Unisex,Medium
+Good Girl,Carolina Herrera,Floriental,Female,Medium
+Good Girl Blush,Carolina Herrera,Floriental,Female,Medium
+Good Girl Supreme,Carolina Herrera,Floriental,Female,Medium
+Very Good Girl,Carolina Herrera,Floriental,Female,Medium
+Very Good Girl Elixir,Carolina Herrera,Floriental,Female,Medium
+212 VIP,Carolina Herrera,Woody Spicy,Female,Medium
+212 VIP Black,Carolina Herrera,Amber Spicy,Female,Medium
+212 Heroes,Carolina Herrera,Woody,Female,Light
+212 Sexy,Carolina Herrera,Floriental,Female,Light
+212 Men,Carolina Herrera,Woody Spicy,Male,Medium
+212 Men NYC,Carolina Herrera,Woody Spicy,Male,Medium
+212 VIP Men,Carolina Herrera,Woody Spicy,Male,Medium
+212 VIP Black Elixir,Carolina Herrera,Amber Spicy,Male,Medium
+Bad Boy,Carolina Herrera,Woody Spicy,Male,Medium
+Bad Boy Le Parfum,Carolina Herrera,Woody Spicy,Male,Medium
+Bad Boy Cobalt,Carolina Herrera,Woody Spicy,Male,Medium
+Amber Desire,Carolina Herrera,Amber,Female,Medium
+Neroli Bohème,Carolina Herrera,Floriental,Female,Medium
+Confidential Oud Couture,Carolina Herrera,Woody,Female,Medium
+Boss Bottled EDT,Hugo Boss,Woody Spicy,Men,Medium
+Boss Bottled EDP,Hugo Boss,Woody Spicy,Men,Strong
+Boss Bottled Infinite,Hugo Boss,Woody Aromatic,Men,Medium
+Boss Bottled Tonic,Hugo Boss,Citrus Aromatic,Men,Light
+Boss The Scent EDT,Hugo Boss,Spicy Oriental,Men,Medium
+Boss The Scent Intense EDP,Hugo Boss,Spicy Oriental,Men,Strong
+Hugo Man EDT,Hugo Boss,Green Aromatic,Men,Light
+Hugo Just Different EDT,Hugo Boss,Woody Aromatic,Men,Light
+Boss Bottled Night EDT,Hugo Boss,Woody Aromatic,Men,Light
+Boss Ma Vie EDP,Hugo Boss,Floriental,Female,Medium
+Boss Femme EDP,Hugo Boss,Floriental,Female,Medium
+Boss The Scent For Her EDP,Hugo Boss,Floriental,Female,Medium
+Boss The Scent Le Parfum EDP,Hugo Boss,Floriental,Female,Medium
+Boss Bottled Oud,Hugo Boss,Woody Oriental,Men,Medium
+Boss Bottled Elixir,Hugo Boss,Woody Spicy,Men,Medium
+Boss The Scent Le Parfum,Hugo Boss,Oriental Woody,Men,Medium
+Boss The Scent Absolute,Hugo Boss,Oriental Woody,Men,Medium
+Hugo Energise,Hugo Boss,Woody Aquatic,Men,Light
+Hugo Just Different,Hugo Boss,Aromatic Green,Men,Light
+Boss Soul,Hugo Boss,Oriental Woody,Men,Medium
+Boss Selection,Hugo Boss,Woody Aromatic,Men,Medium
+Boss Bottled Sport,Hugo Boss,Woody Aromatic,Men,Light
+Boss Bottled Unlimited,Hugo Boss,Citrus Aromatic,Men,Light
+Boss Bottled Night,Hugo Boss,Woody Aromatic,Men,Light
+Boss Ma Vie L'Eau,Hugo Boss,Floral Fruity,Female,Light
+Boss Femme,Hugo Boss,Floral Fruity,Female,Medium
+Boss Nuit Pour Femme,Hugo Boss,Floral Fruity,Female,Medium
+Boss Orange,Hugo Boss,Floral Fruity,Female,Medium
+Boss The Scent For Her,Hugo Boss,Floral Fruity,Female,Medium
+Boss The Scent Magnetic,Hugo Boss,Floral Fruity,Female,Medium
+Boss Alive,Hugo Boss,Floral Fruity,Female,Medium
+Boss The Scent Private Accord,Hugo Boss,Floral Fruity,Female,Medium
+Hugo Reversed,Hugo Boss,Woody Aromatic,Men,Light
+Terre d'Hermès EDT,Hermès,Woody Citrus,Men,Medium
+Terre d'Hermès EDP,Hermès,Woody Citrus,Men,Strong
+Terre d'Hermès Eau Très Fraîche,Hermès,Woody Citrus,Men,Light
+Terre d'Hermès Eau Givrée,Hermès,Woody Citrus,Men,Light
+H24 EDT,Hermès,Aromatic Green,Men,Medium
+H24 Herbes Vives EDP,Hermès,Aromatic Fougere,Men,Medium
+Un Jardin sur le Nil EDT,Hermès,Green Fruity,Unisex,Light
+Un Jardin sur le Toit EDT,Hermès,Green Fruity,Unisex,Light
+Un Jardin Méditerranéen EDT,Hermès,Green Fruity,Unisex,Light
+Un Jardin d'Amalfi EDT,Hermès,Green Fruity,Unisex,Light
+Un Jardin en Méditerranée EDT,Hermès,Green Fruity,Unisex,Light
+24 Faubourg EDP,Hermès,Floriental,Female,Medium
+24 Faubourg EDT,Hermès,Floriental,Female,Light
+Calèche EDP,Hermès,Floriental,Female,Medium
+Calèche EDT,Hermès,Floriental,Female,Light
+Elixir des Merveilles EDP,Hermès,Amber Woody,Female,Medium
+Elixir des Merveilles Bleue EDP,Hermès,Amber Woody,Female,Medium
+Barénia EDP,Hermès,Chypre Fruity,Female,Medium
+Barénia Eau de Parfum Intense,Hermès,Chypre Fruity,Female,Medium
+Barénia Eau de Parfum,Hermès,Chypre Fruity,Female,Medium
+Hermessence Collection EDP,Hermès,Woody Floral,Unisex,Medium
+Oud Alezan EDP,Hermès,Woody Floral,Unisex,Medium
+Épice Marine EDP,Hermès,Woody Floral,Unisex,Medium
+Ambre Narguilé EDP,Hermès,Amber Woody,Unisex,Medium
+Poivre Samarcande EDP,Hermès,Spicy Woody,Unisex,Medium
+Vanille Galante EDP,Hermès,Floriental,Unisex,Medium
+Brin de Réglisse EDP,Hermès,Woody Floral,Unisex,Medium
+Black Orchid EDP,Tom Ford,Oriental Floral,Unisex,Strong
+Black Orchid EDT,Tom Ford,Oriental Floral,Unisex,Medium
+Tobacco Vanille EDP,Tom Ford,Oriental Spicy,Unisex,Strong
+Lost Cherry EDP,Tom Ford,Oriental Fruity,Unisex,Strong
+Velvet Orchid EDP,Tom Ford,Floriental,Female,Medium
+Fucking Fabulous EDP,Tom Ford,Oriental Fougere,Unisex,Strong
+Oud Wood EDP,Tom Ford,Woody Oriental,Unisex,Strong
+Noir de Noir EDP,Tom Ford,Oriental Floral,Unisex,Medium
+White Patchouli EDP,Tom Ford,Chypre Floral,Female,Medium
+Black Orchid Parfum,Tom Ford,Oriental Floral,Unisex,Very Strong
+Neroli Portofino EDT,Tom Ford,Citrus Aromatic,Unisex,Light
+Private Blend Oud Fleur EDP,Tom Ford,Woody Floral,Unisex,Strong
+Fuckin’ Fabulous EDP,Tom Ford,Oriental Spicy,Unisex,Strong
+Delina EDP,Parfums de Marly,Floriental,Female,Strong
+Delina Exclusif EDP,Parfums de Marly,Amber Floral,Female,Strong
+Delina La Rosée EDP,Parfums de Marly,Floriental,Female,Medium
+Valaya EDP,Parfums de Marly,Floral Musky Woody,Female,Strong
+Valaya Exclusif EDP,Parfums de Marly,Floral Musky Woody,Female,Strong
+Castley EDP,Parfums de Marly,Woody Floral,Female,Strong
+Palatine EDP,Parfums de Marly,Woody Fruity,Female,Medium
+Althaïr EDP,Parfums de Marly,Woody Floral,Unisex,Strong
+Haltane EDP,Parfums de Marly,Woody Spicy,Unisex,Strong
+Layton EDP,Parfums de Marly,Amber Spicy,Unisex,Strong
+Layton Exclusif EDP,Parfums de Marly,Amber Spicy,Unisex,Strong
+Greenley EDP,Parfums de Marly,Fruity Woody,Unisex,Medium
+Perseus EDP,Parfums de Marly,Aromatic Woody,Unisex,Strong
+Godolphin EDP,Parfums de Marly,Woody Leather Chypre,Unisex,Strong
+Darley EDP,Parfums de Marly,Amber Fougère,Unisex,Strong
+Habdan EDP,Parfums de Marly,Woody Floral,Unisex,Strong
+Oajan EDP,Parfums de Marly,Amber Spicy,Unisex,Strong
+Stronger With You EDT,Giorgio Armani,Oriental Fougere,Men,Medium
+Stronger With You Intensely EDP,Giorgio Armani,Oriental Spicy,Men,Strong
+Stronger With You Absolutely EDP,Giorgio Armani,Amber Woody,Men,Strong
+Stronger With You Leather EDP,Giorgio Armani,Leather,Men,Strong
+Stronger With You Oud EDP,Giorgio Armani,Woody Oriental,Men,Strong
+Stronger With You Only EDP,Giorgio Armani,Floriental,Men,Medium
+Stronger With You Freeze EDP,Giorgio Armani,Aromatic Aquatic,Men,Medium
+Stronger With You Amber EDP,Giorgio Armani,Amber Spicy,Men,Strong
+Stronger With You Parfum,Giorgio Armani,Amber Spicy,Men,Strong
+Stronger With You Tobacco EDP,Giorgio Armani,Amber Spicy,Men,Strong
+Because It's You EDP,Giorgio Armani,Floriental,Female,Medium
+Because It's You Intensely EDP,Giorgio Armani,Floriental Fruity,Female,Strong
+Armani Code EDT,Giorgio Armani,Oriental Spicy,Men,Medium
+Armani Code Profumo EDP,Giorgio Armani,Oriental Spicy,Men,Strong
+Armani Code Absolu EDP,Giorgio Armani,Oriental Spicy,Men,Strong
+Armani Code Parfum,Giorgio Armani,Oriental Spicy,Men,Strong
+Acqua di Giò EDT,Giorgio Armani,Aquatic Aromatic,Men,Medium
+Acqua di Giò Profondo EDP,Giorgio Armani,Aquatic Aromatic,Men,Strong
+Acqua di Giò Absolu EDP,Giorgio Armani,Woody Aquatic,Men,Strong
+Acqua di Giò Elixir EDP,Giorgio Armani,Aquatic Aromatic,Men,Strong
+Si EDP,Giorgio Armani,Chypre Fruity,Female,Strong
+Si Passione EDP,Giorgio Armani,Floriental Fruity,Female,Strong
+Si Fiori EDP,Giorgio Armani,Floriental Fruity,Female,Medium
+Si Intense EDP,Giorgio Armani,Chypre Fruity,Female,Strong
+My Way EDP,Giorgio Armani,Floriental,Female,Medium
+My Way Intense EDP,Giorgio Armani,Floriental,Female,Strong
+My Way Parfum,Giorgio Armani,Floriental,Female,Strong
+My Way Nectar EDP,Giorgio Armani,Floriental,Female,Strong
+Acqua di Giòia EDP,Giorgio Armani,Aquatic Floral,Female,Medium
+Acqua di Giòia Essenza EDP,Giorgio Armani,Aquatic Floral,Female,Strong
+Donna Born in Roma EDP,Valentino,Floral Woody,Female,Medium
+Donna Born in Roma Intense EDP,Valentino,Amber Floral,Female,Strong
+Donna Born in Roma Coral Fantasy EDP,Valentino,Fruity Floral,Female,Medium
+Donna Born in Roma Green Stravaganza EDP,Valentino,Green Floral,Female,Medium
+Valentina EDP,Valentino,Floriental,Female,Medium
+Valentina Assoluto EDP,Valentino,Floriental,Female,Strong
+Valentina Pink EDP,Valentino,Floral Fruity,Female,Medium
+Valentina Oud Mystique EDP,Valentino,Woody Oriental,Female,Strong
+Valentino Uomo EDT,Valentino,Woody Spicy,Men,Medium
+Valentino Uomo Intense EDP,Valentino,Woody Spicy,Men,Strong
+Valentino Uomo Noir Absolu EDP,Valentino,Woody Aromatic,Men,Strong
+Valentino Uomo Born in Roma EDP,Valentino,Amber Woody,Men,Strong
+Imagination,Louis Vuitton,Woody Aromatic,Unisex,Strong
+L'Immensité,Louis Vuitton,Aromatic Fougere,Men,Strong
+Afternoon Swim,Louis Vuitton,Citrus Aromatic,Unisex,Medium
+Attrape-Rêves,Louis Vuitton,Floriental,Female,Medium
+Heures d'Absence,Louis Vuitton,Floriental,Female,Medium
+Le Jour Se Lève,Louis Vuitton,Floriental,Female,Medium
+Rose des Vents,Louis Vuitton,Floriental,Female,Medium
+Cœur Battant,Louis Vuitton,Floriental,Female,Medium
+Matière Noire,Louis Vuitton,Woody Floral,Unisex,Strong
+Spell on You,Louis Vuitton,Floriental,Female,Medium
+Pacific Chill,Louis Vuitton,Citrus Aromatic,Unisex,Medium
+California Dream,Louis Vuitton,Citrus Aromatic,Unisex,Medium
+City of Stars,Louis Vuitton,Citrus Aromatic,Unisex,Medium
+Apogée,Louis Vuitton,Floriental,Female,Medium
+Au Hasard,Louis Vuitton,Woody Spicy,Unisex,Strong
+Cactus Garden,Louis Vuitton,Aromatic,Unisex,Medium
+Contre Moi,Louis Vuitton,Floriental,Female,Medium
+On the Beach,Louis Vuitton,Citrus Aromatic,Unisex,Medium
+Les Sables Roses,Louis Vuitton,Floriental,Unisex,Medium
+Ombre Nomade,Louis Vuitton,Oud,Unisex,Strong
+Symphony,Louis Vuitton,Floriental,Unisex,Strong
+Dancing Blossom,Louis Vuitton,Floriental,Unisex,Strong
+Myriad,Louis Vuitton,Floriental,Unisex,Strong
+Rhapsody,Louis Vuitton,Floriental,Unisex,Strong
+Paradoxe Eau de Parfum,Prada,Floriental,Female,Medium
+Paradoxe Intense Eau de Parfum,Prada,Amber Floral,Female,Strong
+Paradoxe Virtual Flower Eau de Parfum,Prada,Floral Fruity,Female,Medium
+Paradoxe Radical Essence Parfum,Prada,Amber Woody,Female,Strong
+Luna Rossa Eau de Parfum,Prada,Aromatic Fougere,Men,Medium
+Luna Rossa Ocean Eau de Parfum,Prada,Aquatic Aromatic,Men,Medium
+Luna Rossa Carbon Eau de Parfum,Prada,Woody Aromatic,Men,Medium
+Luna Rossa Extreme Eau de Parfum,Prada,Woody Spicy,Men,Strong
+Luna Rossa Sport Eau de Parfum,Prada,Aromatic Aquatic,Men,Medium
+Luna Rossa Black Eau de Parfum,Prada,Woody Aromatic,Men,Strong
+Luna Rossa Ocean Eau de Toilette,Prada,Aquatic Aromatic,Men,Light
+Les Infusions de Mandarine Eau de Parfum,Prada,Citrus Aromatic,Unisex,Medium
+Les Infusions de Vetiver Eau de Parfum,Prada,Woody Aromatic,Unisex,Medium
+Les Infusions de Iris Eau de Parfum,Prada,Floriental,Unisex,Medium
+Les Infusions de Rose Eau de Parfum,Prada,Floriental,Unisex,Medium
+Les Infusions de Vanille Eau de Parfum,Prada,Amber Vanilla,Unisex,Medium
+Les Infusions de Cèdre Eau de Parfum,Prada,Woody Spicy,Unisex,Medium
+Les Infusions de Gingembre Eau de Parfum,Prada,Citrus Aromatic,Unisex,Medium
+Les Infusions de Rhubarbe Eau de Parfum,Prada,Floral Fruity,Unisex,Medium
+Les Infusions de Figue Eau de Parfum,Prada,Woody Fruity,Unisex,Medium
+Prada Candy Eau de Parfum,Prada,Gourmand,Female,Medium
+Prada Candy Night Eau de Parfum,Prada,Gourmand,Female,Medium
+Prada Candy Florale Eau de Parfum,Prada,Gourmand Floral,Female,Medium
+Prada Candy Kiss Eau de Parfum,Prada,Gourmand Floral,Female,Medium
+Prada Candy Gloss Eau de Parfum,Prada,Gourmand Fruity,Female,Medium
+Prada Candy L'Eau Eau de Parfum,Prada,Gourmand Floral,Female,Medium
+Prada Candy Sugar Pop Eau de Parfum,Prada,Gourmand Fruity,Female,Medium
+Tease Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Tease Rebel Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Love Spell Eau de Toilette,Victoria's Secret,Floral Fruity,Female,Light
+Very Sexy Eau de Parfum,Victoria's Secret,Oriental Floral,Female,Medium
+Very Sexy Now Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Bombshell Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Bombshell Intense Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Heavenly Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Scandalous Eau de Parfum,Victoria's Secret,Amber Floral,Female,Medium
+Victoria Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Love Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Angelic Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Very Sexy Angel Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Love Addict Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Velvet Petals Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Secret Charm Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Love Me Eau de Parfum,Victoria's Secret,Floriental,Female,Medium
+Fantasy Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Midnight Fantasy Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Love by Victoria Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Bombshell Seduction Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Love Spell Eau de Parfum,Victoria's Secret,Floriental Fruity,Female,Medium
+Shalimar Eau de Parfum,Guerlain,Oriental,Female,Strong
+Shalimar Souffle de Parfum,Guerlain,Floriental,Female,Medium
+Shalimar Parfum Initial Eau de Parfum,Guerlain,Floriental,Female,Medium
+Shalimar Cologne,Guerlain,Citrus,Female,Light
+Mon Guerlain Eau de Parfum,Guerlain,Amber Floral,Female,Medium
+Mon Guerlain Bloom of Rose Eau de Parfum,Guerlain,Floriental,Female,Medium
+Mon Guerlain Intense Eau de Parfum,Guerlain,Amber Floral,Female,Medium
+La Petite Robe Noire Eau de Parfum,Guerlain,Floriental Fruity,Female,Medium
+La Petite Robe Noire Intense Eau de Parfum,Guerlain,Floriental Fruity,Female,Medium
+La Petite Robe Noire Black Perfecto Eau de Parfum,Guerlain,Floriental,Female,Medium
+L'Instant de Guerlain Eau de Parfum,Guerlain,Floriental,Female,Medium
+L'Instant de Guerlain Eau de Toilette,Guerlain,Floriental,Female,Light
+Idylle Eau de Parfum,Guerlain,Floriental,Female,Medium
+Idylle Eau de Toilette,Guerlain,Floriental,Female,Light
+Philosykos Eau de Toilette,Diptyque,Woody Fruity,Unisex,Medium
+Do Son Eau de Toilette,Diptyque,Floral,Unisex,Medium
+L'Ombre dans l'Eau Eau de Toilette,Diptyque,Floral Fruity,Unisex,Medium
+Tubéreuse Eau de Toilette,Diptyque,Floral,Unisex,Medium
+Eau Rose Eau de Toilette,Diptyque,Floral,Unisex,Medium
+Fleur de Peau Eau de Parfum,Diptyque,Floriental,Unisex,Medium
+Volutes Eau de Parfum,Diptyque,Oriental,Unisex,Medium
+Santé Eau de Toilette,Diptyque,Citrus Aromatic,Unisex,Light
+Oud Palao Eau de Parfum,Diptyque,Oud Floral,Unisex,Strong
+Do Son Eau de Parfum,Diptyque,Floral,Unisex,Medium
+English Pear & Freesia Cologne,Jo Malone,Floral Fruity,Unisex,Medium
+Peony & Blush Suede Cologne,Jo Malone,Floral,Female,Medium
+Lime Basil & Mandarin Cologne,Jo Malone,Citrus Aromatic,Unisex,Medium
+Wood Sage & Sea Salt Cologne,Jo Malone,Woody Aromatic,Unisex,Medium
+Pomegranate Noir Cologne,Jo Malone,Oriental Fruity,Female,Medium
+Nectarine Blossom & Honey Cologne,Jo Malone,Floral Fruity,Female,Medium
+Red Roses Cologne,Jo Malone,Floral,Female,Medium
+Amber & Lavender Cologne,Jo Malone,Amber Floral,Unisex,Medium
+Wild Bluebell Cologne,Jo Malone,Floral,Female,Medium
+English Oak & Redcurrant Cologne,Jo Malone,Woody Fruity,Unisex,Medium
+Ralph Eau de Parfum,Ralph Lauren,Floriental,Female,Medium
+Ralph Eau de Toilette,Ralph Lauren,Floriental,Female,Medium
+Romance Eau de Parfum,Ralph Lauren,Floriental,Female,Medium
+Romance Eau de Toilette,Ralph Lauren,Floriental,Female,Medium
+Notorious Eau de Parfum,Ralph Lauren,Floriental,Female,Medium
+Blue Eau de Toilette,Ralph Lauren,Aromatic Fougere,Men,Medium
+Polo Black Eau de Parfum,Ralph Lauren,Woody Aromatic,Men,Medium
+Polo Red Eau de Parfum,Ralph Lauren,Woody Spicy,Men,Medium
+Polo Blue Eau de Parfum,Ralph Lauren,Aromatic Fougere,Men,Medium
+Polo Green Eau de Parfum,Ralph Lauren,Woody Aromatic,Men,Medium
+Polo Eau de Toilette,Ralph Lauren,Woody Aromatic,Men,Medium
+Abaan,Lattafa,Unknown,Unisex,Medium
+Adeeb,Lattafa,Unknown,Unisex,Medium
+Afeef,Lattafa,Unknown,Unisex,Medium
+Afkaar,Lattafa,Unknown,Unisex,Medium
+Al Awsaaf,Lattafa,Unknown,Unisex,Medium
+Al Azal,Lattafa,Unknown,Men,Medium
+Al Dur Al Maknoon Gold,Lattafa,Unknown,Unisex,Strong
+Al Dur Al Maknoon Silver,Lattafa,Unknown,Unisex,Strong
+Qaeed Al Fursan,Lattafa,Oriental Woody,Unisex,Strong
+Al Muarikh The Historian,Lattafa,Unknown,Unisex,Medium
+Al Najris,Lattafa,Unknown,Unisex,Medium
+Ameer Al Oudh,Lattafa,Unknown,Unisex,Strong
+Ameer Al Oudh Intense Oud,Lattafa,Unknown,Unisex,Strong
+Amwaaj Al Oud,Lattafa,Unknown,Unisex,Medium
+Anfas Oud,Lattafa,Unknown,Unisex,Medium
+Angham,Lattafa,Unknown,Unisex,Strong
+Atheeri,Lattafa,Unknown,Female,Medium
+Atlas,Lattafa,Unknown,Unisex,Medium
+Aura,Lattafa,Unknown,Unisex,Medium
+Awraq Al Oud,Lattafa,Unknown,Unisex,Strong
+Asad,Lattafa,Unknown,Unisex,Strong
+Asad Bourbon,Lattafa,Unknown,Unisex,Medium
+Bade'e Al Oud Honor & Glory,Lattafa,Unknown,Unisex,Strong
+Bade'e Al Oud Sublime,Lattafa,Unknown,Unisex,Strong
+Eclaire,Lattafa,Floral Fruity Gourmand,Women,Strong
+Fakhar,Lattafa,Unknown,Unisex,Medium
+Fakhar Black,Lattafa,Unknown,Unisex,Medium
+Khamrah,Lattafa,Unknown,Unisex,Strong
+Khamrah Qahwa,Lattafa,Unknown,Unisex,Strong
+Khamrah Dukhan,Lattafa,Unknown,Unisex,Strong
+Liam,Lattafa,Unknown,Unisex,Strong
+Nebras,Lattafa,Unknown,Unisex,Medium
+Raghba,Lattafa,Unknown,Unisex,Strong
+Dynasty,Lattafa,Woody Spicy,Unisex,Medium
+Victoria,Lattafa,Unknown,Unisex,Medium
+The Kingdom (Women),Lattafa,Floral Fruity Gourmand,Women,Medium
+Bright Peach,Maison Alhambra,Fruity Floral,Unisex,Strong
+Woody Oud,Maison Alhambra,Woody Spicy,Unisex,Medium
+Lovely Cherie,Maison Alhambra,Cherry Gourmand,Unisex,Medium
+Toscano Leather,Maison Alhambra,Leather,Unisex,Light
+Yeah,Maison Alhambra,Fresh Aromatic,Unisex,Light
+Tobacco Touch,Maison Alhambra,Amber Tobacco,Unisex,Medium
+Jorge di Profumo,Maison Alhambra,Aquatic Aromatic,Unisex,Light
+Porto Neroli,Maison Alhambra,Citrus Aromatic,Unisex,Medium
+Intense Peach,Maison Alhambra,Fruity Floral,Unisex,Medium
+Sceptre Bronzite,Maison Alhambra,Unknown,Unisex,Medium
+Kismet Angel,Maison Alhambra,Unknown,Unisex,Medium
+Tabac,Maison Alhambra,Tabac Accord,Unisex,Medium
+Signatures No. III,Maison Alhambra,Unknown,Unisex,Medium
+Zaffiro Crafted Oud,Maison Alhambra,Unknown,Unisex,Strong
+Amber & Leather,Maison Alhambra,Amber Leather,Unisex,Strong
+Salvo Elixir,Maison Alhambra,Unknown,Unisex,Strong
+Perseus,Maison Alhambra,Unknown,Unisex,Strong
+Black Origami,Maison Alhambra,Floral Chocolate,Unisex,Medium
+Floral Ambrosia,Maison Alhambra,Floriental,Unisex,Medium
+Kingsman,Maison Alhambra,Woody Aromatic,Unisex,Medium
+Rose Oud,Maison Alhambra,Amber Floral,Unisex,Medium
+Karat,Maison Alhambra,Gourmand,Unisex,Medium
+Opera Noir,Maison Alhambra,Oriental Floral,Unisex,Medium
+Amberley Ombre Blue,Maison Alhambra,Patchouli Fig,Unisex,Strong
+Amberley Pur Oud,Maison Alhambra,Woody Oud,Unisex,Strong
+Evoke For Him,Ajmal,Aromatic,Men,Strong
+Blu,Ajmal,Floral Aquatic,Men,Medium
+Amber Wood,Ajmal,Woody Amber,Unisex,Medium
+Wisal Layel,Ajmal,Fruity Floral Woody,Unisex,Strong
+Amber Musc,Ajmal,Amber Musk,Unisex,Strong
+Patchouli Wood,Ajmal,Woody Spicy,Unisex,Medium
+Moshriqa,Ajmal,Floral Spicy Oriental,Unisex,Strong
+Musk Rose,Ajmal,Floral Musk,Unisex,Strong
+Oudh Mukhallat,Ajmal,Oudh Blend,Unisex,Strong
+Dahn Al Oudh Zayeed,Ajmal,Rich Oudh,Unisex,Strong
+Majmua,Ajmal,Floral Amber Woody,Unisex,Strong
+1001 Nights,Ajmal,Woody Spicy,Unisex,Medium
+Kuro,Ajmal,Fresh Spicy,Unisex,Light
+Silver Shade,Ajmal,Floral Powdery,Unisex,Light
+Wisal Dhahab,Ajmal,Floral Oriental,Unisex,Strong
+Bombay Dreams,Ajmal,Floral,Women,Medium
+Artisan Fleur Silk,Ajmal,Floral,Women,Medium
+Amber Musc Noir (Amber Musk EDP),Ajmal,Amber Musk,Unisex,Strong
+Ambre Pimente,Ajmal,Spicy Amber,Men,Strong
+Sacred Love,Ajmal,Citrus Floral,Women,Light
+Bling (Women),Ajmal,Floral,Women,Medium
+Amaze,Ajmal,Fresh Aromatic,Men,Medium
+Song Of Oud,Ajmal,Woody Oud,Unisex,Strong
+Amber Wood Noir,Ajmal,Woody Musky,Unisex,Strong
+Silent Storm,Ajmal,Citrus Amber,Unisex,Medium
+Zeal,Ajmal,Fresh Spicy,Unisex,Medium
+Mukhalat Al Raki,Ajmal,Floral Woody Musky,Unisex,Strong
+Colaba Mukhalat,Ajmal,Floral Ambery,Unisex,Strong
+Vanilla Amber Oil,Ajmal,Gourmand Vanilla,Unisex,Strong
+Perfume,Brand,Category,Target Audience,Longevity
+Amber Is Great,Zimaya,Fruity Amber,Unisex,Medium
+Yaa Umree,Zimaya,Creamy Floral,Women,Medium
+Mazaaj Infused,Zimaya,Spicy Gourmand,Men,Strong
+Hawwa Pink,Zimaya,Fruity Floral,Women,Strong
+Hawwa Red,Zimaya,Fruity Floral,Women,Medium
+Itqan Noir,Zimaya,Spicy Woody,Unisex,Strong
+Stallion,Zimaya,Fresh,Unisex,Medium
+Legend EDT,Montblanc,Aromatic Fougere,Men,Medium
+Legend EDP,Montblanc,Aromatic Fougere,Men,Strong
+Legend Spirit,Montblanc,Woody Aromatic,Men,Medium
+Legend Blue,Montblanc,Fresh Aquatic,Men,Medium
+Legend Red,Montblanc,Woody Fruity,Men,Medium
+Legend Night,Montblanc,Woody Aromatic,Men,Medium
+Explorer,Montblanc,Woody Aromatic,Men,Medium
+Signature,Montblanc,Floral Musk,Women,Light
+Signature Absolue,Montblanc,Tropical Floral,Women,Strong
+Instant Crush,Mancera,Amber Floral,Unisex,Strong
+Cedrat Boise,Mancera,Citrus Aromatic,Unisex,Strong
+Red Tobacco,Mancera,Tobacco Spicy,Unisex,Strong
+Black Vanilla,Mancera,Spicy Amber,Unisex,Strong
+Feminity,Mancera,Floral Powdery,Women,Medium
+Pearl,Mancera,Fig Floral Musk,Women,Strong
+Velvet Vanilla,Mancera,Floriental,Women,Strong
+Roses Vanille,Mancera,Floriental,Women,Strong
+Hindu Kush,Mancera,Woody,Unisex,Strong
+Holiday,Mancera,Fresh Oriental,Unisex,Medium
+Aoud Lemon Mint,Mancera,Fresh Woody,Unisex,Strong
+French Riviera,Mancera,Citrus Aromatic,Unisex,Strong
+Wind Wood,Mancera,Woody Floral,Men,Strong
+Roses Greedy,Mancera,Floral Gourmand,Women,Medium
